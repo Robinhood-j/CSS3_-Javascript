@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Interactive Web Experience</h1>
+        <p>CSS3 Animations + JavaScript Functions</p>
+    </div>
+    
+    <div class="controls">
+        <button class="btn" onclick="animateAllCards()">Animate Cards</button>
+        <button class="btn btn-secondary" onclick="toggleCardVisibility()">Toggle Cards</button>
+        <button class="btn" onclick="showLoadingDemo()">Loading Demo</button>
+        <button class="btn btn-secondary" onclick="calculateAndShow()">Calculate Demo</button>
+        <button class="btn" onclick="resetAll()">Reset All</button>
+    </div>
+    
+    <!-- Status indicator -->
+    <div class="status" id="status">Ready</div>
+    
+    <!-- Loading spinner -->
+    <div class="spinner" id="spinner"></div>
+    
+    <div class="gallery" id="gallery">
+        <div class="card" onclick="showCardModal(this)">
+            <div class="card-icon">🎨</div>
+            <h3>CSS Animations</h3>
+            <p>Beautiful transitions and keyframe animations that bring your interface to life with smooth, engaging visual effects.</p>
+        </div>
+        
+        <div class="card" onclick="showCardModal(this)">
+            <div class="card-icon">⚡</div>
+            <h3>JavaScript Functions</h3>
+            <p>Powerful, reusable functions with proper scope management, parameters, and return values for dynamic interactions.</p>
+        </div>
+        
+        <div class="card" onclick="showCardModal(this)">
+            <div class="card-icon">🔄</div>
+            <h3>Interactive Elements</h3>
+            <p>Dynamic user interface elements that respond to user input with smooth animations and visual feedback.</p>
+        </div>
+        
+        <div class="card" onclick="showCardModal(this)">
+            <div class="card-icon">✨</div>
+            <h3>Modern Design</h3>
+            <p>Clean, contemporary styling with gradients, shadows, and responsive layouts that work across all devices.</p>
+        </div>
+    </div>
+    
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="hideModal()">&times;</button>
+            <div id="modal-body">
+                <h2>Card Details</h2>
+                <p>This is a modal demonstration showing dynamic content loading.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
